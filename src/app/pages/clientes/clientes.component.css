@@ -1,0 +1,19 @@
+/* clientes.component.css */
+
+.clientes-container {
+  margin-top: 20px;
+}
+
+.clientes-container h2 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.clientes-container button {
+  margin-right: 8px;
+}
+
+/* Mensagens */
+.mensagem {
+  font-size: 14px;
+}

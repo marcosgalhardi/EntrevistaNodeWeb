@@ -1,0 +1,29 @@
+.criar-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.criar-container label {
+  display: block;
+  margin-top: 10px;
+}
+
+.criar-container input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+}
+
+.mensagem {
+  color: red;
+  margin-top: 10px;
+}
+

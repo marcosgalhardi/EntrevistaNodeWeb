@@ -1,0 +1,43 @@
+<div class="container card">
+<div class="top-bar">
+  <h2>Bem-vindo, {{ usuarioNome }} 👋</h2>
+
+  <h3>Clientes</h3>
+
+  <button class="primary" routerLink="/clientes/criar">
+    <lucide-icon name="Plus" size="16" />Novo Cliente</button>
+  <button (click)="authService.logout()">
+    <lucide-icon name="LogOut" size="16"/>Sair</button>
+</div>
+
+
+
+<div class="mensagem" [ngClass]="mensagem.includes('erro') ? 'error' : 'success'" *ngIf="mensagem">
+  {{ mensagem }}
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nome</th>
+      <th>Email</th>
+      <th>Saldo</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let c of clientes">
+      <td>{{ c.nome }}</td>
+      <td>{{ c.email }}</td>
+      <td>{{ c.saldo | number:'1.2-2' }}</td>
+      <td>
+        <button class="secondary" [routerLink]="['/clientes', c.id, 'editar']">
+          <lucide-icon name="Edit" size="16" />Editar</button>
+        <button class="danger" (click)="excluir(c.id)">
+          <lucide-icon name="Trash2" size="16" />Excluir</button>
+        <button [routerLink]="['/clientes', c.id, 'depositar']">Depositar</button>
+        <button [routerLink]="['/clientes', c.id, 'sacar']">Sacar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

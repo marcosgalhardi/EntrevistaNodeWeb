@@ -1,0 +1,18 @@
+<div class="sacar-container">
+  <h2>Sacar</h2>
+
+  <p><strong>Cliente:</strong> {{ cliente.nome }}</p>
+  <p><strong>Saldo atual:</strong> {{ cliente.saldo | number:'1.2-2'  }}</p>
+
+  <form (ngSubmit)="sacar()">
+    <div>
+      <label>Valor</label>
+      <input type="number" [(ngModel)]="valor" name="valor" required min="0.01" step="0.01">
+    </div>
+
+    <button class="primary" type="submit">Sacar</button>
+    <button class="secondary" type="button" (click)="router.navigate(['/clientes'])">Cancelar</button>
+  </form>
+
+  <p *ngIf="mensagem" class="mensagem">{{ mensagem }}</p>
+</div>

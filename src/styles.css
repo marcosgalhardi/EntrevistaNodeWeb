@@ -1,0 +1,139 @@
+/* styles.css */
+
+/* Reset e fonte */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Layout principal */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Botões */
+button {
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  margin-right: 4px;
+  border-radius: 6px;
+  padding: 8px 16px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+button:focus {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Botões específicos */
+button.primary {
+  background-color: #4f46e5; /* Indigo */
+  color: white;
+}
+
+button.primary:hover {
+  background-color: #4338ca;
+}
+
+button.secondary {
+  background-color: #e5e7eb; /* Gray */
+  color: #333;
+}
+
+button.secondary:hover {
+  background-color: #d1d5db;
+}
+
+button.danger {
+  background-color: #ef4444; /* Red */
+  color: white;
+}
+
+button.danger:hover {
+  background-color: #dc2626;
+}
+
+/* Mensagens */
+.mensagem {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.mensagem-error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.mensagem-success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+/* Cards para formulários e containers */
+.card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.card-header { font-weight: 600; margin-bottom: 10px; }
+.card-body { padding: 10px 0; }

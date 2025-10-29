@@ -1,0 +1,22 @@
+<div class="criar-container">
+  <h2>Criar Cliente</h2>
+
+  <form (ngSubmit)="salvar()">
+    <div>
+      <label>Nome</label>
+      <input type="text" [(ngModel)]="cliente.nome" name="nome" required>
+    </div>
+
+    <div>
+      <label>Email</label>
+      <input type="email" [(ngModel)]="cliente.email" name="email" required>
+    </div>
+
+    <button class="primary" type="submit">Salvar</button>
+    <button class="secondary" type="button" (click)="router.navigate(['/clientes'])">Cancelar</button>
+  </form>
+
+   <p *ngIf="mensagem" [ngClass]="mensagem.includes('erro') ? 'error' : 'success'">
+    {{ mensagem }}
+  </p>
+</div>
